@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Creator</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" href="27d4229a-d1d6-4f4c-8e49-11e5a3da19e3.png" type="image/png" />
+</head>
+<body>
+    
+    <div class="glow">
+
+    </div>
+
+    <div id="trail">
+
+    </div>
+
+    <section id="intro-main">
+        <nav class="navigation-bar" id="navigation-bar">
+            <div class="user-icon" id="user-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                </svg>
+                <p>Welcome, $Username</p>
+            </div>
+
+                <ul id="navigation-options">
+                    <li class="navigation-option"><a href="">View List</a></li>
+                    <li class="navigation-option"><a href="">Create List</a></li>
+                    <li class="navigation-option"><a href="">Settings</a></li>
+                    <li class="navigation-option-line"><a href=""></a></li>
+                    <li class="navigation-option"><a href="">Log Out</a></li>
+                </ul>
+        </nav>
+
+
+        <div class="intro">
+            <h1>My List</h1>
+
+            <div id="intro-stats" class="intro-stats">
+                <div>
+                    <h3>Lists <br> Created</h3>
+                     <p id="intro-stat-created">0</p>
+                </div>
+
+                <div>
+                    <h3>Lists <br> Completed</h3>
+                     <p id="intro-stat-done">0</p>
+                </div>
+
+                <div>
+                    <h3>Lists Uncompleted</h3>
+                      <p id="intro-stat-undone">0</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="list-storage">
+        <div id="list-name-animate">
+            <p class="list-name one">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name two">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name three">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name four">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name five">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name six">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name seven">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name eight">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name nine">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name ten">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name eleven">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name twelve">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name thirteen">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name fourteen">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name fifteen">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+        </div>
+
+        <div class="list-storage-boxes" id="list-storage-boxes">
+            
+            <div onclick="listCreate()" class="list-storage-box one">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+            </div>
+
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star">★</p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+            <div class="list-storage-box ">
+                <h5 id="create-task-title"></h5>
+                <p id="create-task-prio-text">Priority</p>
+                <div id="create-task-prio-stars">
+                    <p id="create-task-star"></p>
+                </div>
+            </div>
+        </div>
+        <div id="list-name-animate two">
+            <p class="list-name one">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name two">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name three">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name four">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name five">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name six">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name seven">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name eight">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name nine">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name ten">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name eleven">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name twelve">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name thirteen">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name fourteen">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+            <p class="list-name fifteen">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+            </p>
+        </div>
+
+
+        <div id="end-stats" class="end-stats">
+            <div class="end-stat percentage">
+                <h4>Success Rate</h4>
+                <h5>100<b>%</b></h5>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+            </div>
+            <div class="end-stat time">
+                <h4>Minutes Spent</h4>
+                <h5 id="minutesSpent">0</h5>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+            </div>
+            <div class="end-stat curTime">
+                <h4>Current Date</h4>
+                <h5 id="currDateDay"></h5>
+                <h6 id="currDateNumber"></h6>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <section id="create-section">
+        <h1>Create a Task</h1>
+        <form action="" id="create-form">
+            <div>
+            <label for="text">Task Title</label>
+            <input type="text" 
+            autocomplete="off"
+            maxlength="20"
+            id="task-title"
+            />
+
+            <label for="description">Description</label>
+            <input type="text"
+            autocomplete="off"
+            maxlength="150"
+            id="task-description"
+            />
+            </div>
+
+            <div>
+            <label for="date">Completion Date</label>
+            <input type="date"
+            id="task-date"
+            name="date"
+            />
+
+            <label for="task-priority">Priority 1–5</label>
+    <input type="number"
+       id="task-color"
+       name="priority"
+       min="1"
+       max="5"
+       />
+            </div>
+
+            <img src="27d4229a-d1d6-4f4c-8e49-11e5a3da19e3.png" alt="logo"/>
+            <button id="create-section-button">Create</button>
+        </form>
+    </section>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

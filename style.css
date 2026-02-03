@@ -1,0 +1,409 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+@keyframes buttonGlow {
+    0% {
+        background-position: center;
+
+    }
+    50%{
+        background-position: top;
+
+    }
+    100%{
+        background-position: center;
+    }
+}
+
+* {
+    font-family: 'Poppins';
+    text-decoration: none;
+    padding: 0;
+    margin: 0;
+    user-select: none;
+}
+
+:root {
+    --blue-dark: rgb(8, 8, 75);
+    --blue-text: #6868f5;
+    --purple-light: rgb(160, 121, 252);
+    --silver: rgb(209, 207, 238);
+    --degree-30: 30deg;
+}
+
+body {
+    background: rgb(8, 8, 75);
+    color: white;
+    overflow: hidden;
+}
+
+.title {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+}
+
+/* Bubble animations */
+
+@keyframes upDown1{
+    0% {
+        bottom: -2%;
+        box-shadow: 0px 0px 200px var(--blue-text) inset;
+
+    }
+    50% {
+        bottom: -4%;
+        box-shadow: 0px 0px 220px var(--blue-text) inset;
+    }
+    100%{
+        bottom: -2%;
+        box-shadow: 0px 0px 200px var(--blue-text) inset;
+    }
+}
+
+@keyframes upDown2{
+    0% {
+        top: -15%;
+        box-shadow: 0px 0px 200px var(--blue-text) inset;
+
+    }
+    50% {
+        top: -18%;
+        box-shadow: 0px 0px 300px var(--blue-text) inset;
+    }
+    100%{
+        top: -15%;
+        box-shadow: 0px 0px 200px var(--blue-text) inset;
+    }
+}
+
+
+@keyframes upDown3{
+    0% {
+        bottom: 5%;
+        box-shadow: 0px 0px 160px var(--purple-light) inset;
+
+    }
+    50% {
+        bottom: 2%;
+        box-shadow: 0px 0px 140px var(--purple-light) inset;
+    }
+    100%{
+        bottom: 5%;
+        box-shadow: 0px 0px 160px var(--purple-light) inset;
+    }
+}
+
+
+@keyframes upDown4{
+    0% {
+        top: 5%;
+        box-shadow: 0px 0px 200px var(--purple-light) inset;
+
+    }
+    50% {
+        top: 1%;
+        box-shadow: 0px 0px 300px var(--purple-light) inset;
+    }
+    100%{
+        top: 5%;
+        box-shadow: 0px 0px 200px var(--purple-light) inset;
+    }
+}
+
+@keyframes upDown5{
+    0% {
+        top: 60%;
+        opacity: 0;
+    }
+    50% {
+        top: 63%;
+        opacity: 0;
+    }
+    100%{
+        top: 60%;
+        opacity: 50%;
+    }
+}
+
+
+/* Bubble decoration */
+
+.bubble {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: var(--blue-dark);
+    box-shadow: 0px 0px 200px var(--blue-text) inset;
+    clip-path: circle(50%);
+}
+
+.bubble.one{
+    width: 300px;
+    height: 300px;
+    bottom: -3%;
+    left: -5%;
+    animation: upDown1 4s infinite;
+}
+
+.bubble.two {
+    width: 700px;
+    height: 700px;
+    top: -15%;
+    right: -15%;
+    animation: upDown2 10s infinite;
+}
+
+.bubble.three {
+    width: 200px;
+    height: 200px;
+    box-shadow: 0px 0px 100px var(--purple-light) inset;
+    bottom: 5%;
+    right: 15%;
+    animation: upDown3 8s infinite;
+}
+
+.bubble.four {
+    width: 400px;
+    height: 400px;
+    left: 2%;
+    top: 5%;
+    animation: upDown4 15s infinite;
+}
+
+.bubble.five {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    box-shadow: 0px 0px 80px var(--purple-light) inset;
+    left: 25%;
+    top: 60%;
+    opacity: 50%;
+    animation: upDown5 5s ease;
+}
+
+/* Bubble decoration */
+
+.title-intro {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.title-intro h1 {
+    font-size: 8rem;
+    color: #6868f5;
+    text-shadow: 0px 3px 5px var(--blue-text);
+    font-weight: 1000;
+    border-top: 1px solid var(--purple-light);
+}
+
+.title-intro h2 {
+    text-align: center;
+    color: rgb(160, 121, 252);
+    font-size: 33px;
+    padding-top: 10px;
+    border-top: 1px solid var(--purple-light);
+    text-shadow: 0px 2px 3px var(--purple-light);
+}
+
+.title-intro h3 {
+    font-weight: 100;
+    font-size: 0.7rem;
+    font-style: italic;
+    color: rgb(209, 207, 238);
+    margin-top: 20px;
+}
+
+#initiate {
+    height: 70px;
+    width: 150px;
+    opacity: 1;
+    text-align: center;
+    margin-top: 80px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(to top right, var(--purple-light), var(--blue-dark), var(--blue-dark), var(--blue-dark), var(--blue-dark));
+    transition: 0.3s ease;
+    background-size: 1000%;
+    color: var(--silver);
+    box-shadow: 0px 0px 5px var(--purple-light) inset;
+    text-shadow: 0px 1px 2px var(--silver);
+    cursor: pointer;
+}
+
+#initiate:hover {
+    background-position: center;
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px var(--purple-light) inset;
+}
+
+
+
+
+/* -------- */
+
+@keyframes moveLeft {
+    from {
+        left: -100%
+    }
+    to{
+        left: 0;
+    }
+}
+
+@keyframes pulse {
+    0%{
+        transform: scale(1.1);
+    }
+    50%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(1.1);
+    }   
+}
+
+#title-cover {
+    width: 100%;
+    height: 100vh;
+    background: var(--blue-dark);
+    position: absolute;
+    left: -100%;
+    transition: 2.5s ease;
+    z-index: 1;
+    animation: none;
+    /* Changes animation from --> moveLeft 3s; */
+}
+
+
+
+
+#title-options {
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    opacity: 0%;
+    z-index: 0;
+    transition: 0.7s;
+    background: transparent;
+    /* Changes the color of background from --> var(--blue-dark) */
+}
+
+#title-options img {
+    width: 450px;
+    max-width: 450px;
+    position: absolute;
+    left: 50%;
+    top: 45%;
+    filter: contrast(120%);
+    translate: -50% -50%;
+    animation: pulse 2s infinite;
+}
+
+
+
+.loading {
+    height: 50px;
+    width: 350px;
+    position: absolute;
+    left: 50%;
+    top: 75%;
+    translate: -50%;
+    border-radius: 40px;
+    position: absolute;
+    border: 5px solid var(--purple-light);
+    transition: 0.5s ease;
+}
+
+.loading::before {
+    content: '';
+    width: 40px;
+    height: 50px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 1; 
+    /* Change opacity to 1 after finishing the 2 buttons */
+    animation: none;
+    transition: 3.7s ease-in;
+    background: var(--purple-light);
+    border-radius: 40px;
+    box-shadow: 0px 2px 50px var(--purple-light);
+}
+
+.loading.animate::before {
+    width: 355px;
+}
+
+#loading-text {
+    position: absolute;
+    letter-spacing: 0.5px;
+    font-weight: 1000;
+    text-shadow: 0px 1px 5px white;
+    left: 50%;
+    top: 50%;
+    transition: 2s ease;
+    opacity: 0;
+    translate: -50% -50%;
+    z-index: -1;
+    text-transform: uppercase;
+}
+
+
+.login-buttons {
+    width: 100%;
+    position: relative;
+    display: flex;
+    transition: 1.5s ease;
+    top: 0;
+    opacity: 0;
+    left: 0;
+    z-index: -1;
+    justify-content: space-around;
+}
+
+.login-buttons button{
+    position: absolute;
+    border: 5px solid var(--silver);
+    box-shadow: 0px 0px 0px var(--silver) inset;
+    width: 45%;
+    height: 50px;
+    border-radius: 40px;
+    background: transparent;
+    color: transparent;
+    transition: 1.5s ease;
+    top: 0;
+    left: 50%;
+    translate: -50%;
+    cursor: pointer;
+    /* change color to white after js */
+}
+
+.login-buttons button:hover {
+    background: var(--blue-text);
+    transition: 0.5s;
+    transform: translateY(5px);
+}
+
+
+#btn-login {
+    left: 50%;
+    color: transparent;
+}
+
+#btn-register {
+    left: 50%;
+    color: transparent;
+}
+
+
+a {
+    color: var(--silver);
+}
+
+
+
